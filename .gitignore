@@ -1,0 +1,27 @@
+# Build artifacts
+/simple-audio-router2BlackHole
+/tests/test_main
+*.o
+*.d
+*.a
+*.dylib
+*.so
+
+# CMake or ad-hoc build directories
+/build/
+/cmake-build-*/
+
+# macOS
+.DS_Store
+
+# Xcode / SwiftPM noise, in case the project grows that way later
+DerivedData/
+.build/
+*.xcuserdata/
+*.xcuserstate
+
+# Local editor settings
+.vscode/
+.idea/
+
+memo.txt
